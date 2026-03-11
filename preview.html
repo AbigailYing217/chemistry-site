@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AS Level Chemistry Knowledge Base</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f5f7fb;
+margin:0;
+padding:0;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+#searchBar{
+width:60%;
+padding:12px;
+font-size:16px;
+border-radius:8px;
+border:none;
+margin-top:10px;
+}
+
+.container{
+width:80%;
+margin:auto;
+margin-top:30px;
+}
+
+.chapter{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.chapter h2{
+color:#2c3e50;
+}
+
+.hidden{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AS Level Chemistry Knowledge Base</h1>
+<p>Search any chemistry concept</p>
+
+<input type="text" id="searchBar" placeholder="Search chemistry topics..."
+onkeyup="searchTopic()">
+</header>
+
+<div class="container" id="content">
+
+<div class="chapter">
+<h2>Atomic Structure</h2>
+<p>
+Atoms consist of protons, neutrons and electrons.
+Key concepts include isotopes, electronic configuration,
+ionisation energy and mass spectrometry.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Atoms, Molecules and Stoichiometry</h2>
+<p>
+The mole concept, empirical formula, molecular formula,
+chemical equations and reacting masses calculations.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Chemical Bonding</h2>
+<p>
+Ionic bonding, covalent bonding and metallic bonding.
+Intermolecular forces include hydrogen bonding,
+dipole-dipole interactions and London forces.
+</p>
+</div>
+
+<div class="chapter">
+<h2>States of Matter</h2>
+<p>
+Gas laws, ideal gas equation, kinetic theory of gases
+and intermolecular forces affecting boiling points.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Chemical Energetics</h2>
+<p>
+Enthalpy changes, Hess's Law, bond energies,
+energy cycles and exothermic vs endothermic reactions.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Electrochemistry</h2>
+<p>
+Redox reactions, oxidation states, electrolysis,
+half equations and electrode processes.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Equilibria</h2>
+<p>
+Reversible reactions, dynamic equilibrium,
+Le Chatelier's principle and equilibrium constants.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Reaction Kinetics</h2>
+<p>
+Rate of reaction, collision theory,
+Maxwell-Boltzmann distribution and catalysts.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Periodic Table</h2>
+<p>
+Trends in atomic radius, ionisation energy,
+electronegativity and properties across periods.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Group 2 Elements</h2>
+<p>
+Properties and reactions of alkaline earth metals,
+thermal stability and solubility of compounds.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Group 17 Elements</h2>
+<p>
+Halogens, displacement reactions, trends in reactivity
+and physical properties.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Organic Chemistry Introduction</h2>
+<p>
+Functional groups, homologous series,
+structural isomerism and organic nomenclature.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Hydrocarbons</h2>
+<p>
+Alkanes and alkenes, free radical substitution,
+addition reactions and cracking.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Halogen Derivatives</h2>
+<p>
+Halogenoalkanes, nucleophilic substitution
+and elimination reactions.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Alcohols</h2>
+<p>
+Structure, oxidation reactions, dehydration
+and preparation of alcohols.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Carbonyl Compounds</h2>
+<p>
+Aldehydes and ketones, nucleophilic addition,
+oxidation and reduction reactions.
+</p>
+</div>
+
+<div class="chapter">
+<h2>Analytical Techniques</h2>
+<p>
+Infrared spectroscopy, mass spectrometry
+and chromatography techniques.
+</p>
+</div>
+
+</div>
+
+<script>
+
+function searchTopic(){
+
+let input=document.getElementById("searchBar").value.toLowerCase()
+
+let chapters=document.getElementsByClassName("chapter")
+
+for(let i=0;i<chapters.length;i++){
+
+let text=chapters[i].innerText.toLowerCase()
+
+if(text.includes(input)){
+chapters[i].style.display="block"
+}else{
+chapters[i].style.display="none"
+}
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
